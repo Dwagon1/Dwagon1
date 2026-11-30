@@ -19,6 +19,7 @@
 - my kins are sort of like personalitys!! i'm mostly pebble though!!
 <img width="435" height="371" alt="Screenshot 2026-12-01 at 12 17 19 AM" src="https://github.com/user-attachments/assets/9c815eee-e74c-46a6-98ed-f1e5cba345e7" />
 ⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝
+
 thats it ok? i'm to lazy to do the restahh 
 𐂯 -"arf arf!!!!"
 might add more later 
