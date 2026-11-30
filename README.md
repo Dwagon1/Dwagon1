@@ -21,4 +21,5 @@ thats it ok? i'm to lazy to do the restahh
 𐂯 -"arf arf!!!!"
 might add more later 
 ⏝.⏝.⏝.⏝.⏝.
-https://cdn.discordapp.com/attachments/1566812939405500456/1566812939900424242/Screenshot_2026-11-03_at_12.52.54_AM.png?ex=6b0e2902&is=6b0cd782&hm=ae7cdd596fcaba9fbf2be8c8e20c20d0218daf6e63a5d04fdabd3be7577a491a&
+<img width="251" height="459" alt="Screenshot 2026-12-01 at 12 05 31 AM" src="https://github.com/user-attachments/assets/f66f890d-0961-4d47-9fc3-8fc974d7cffc" />
+
