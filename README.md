@@ -1,3 +1,4 @@
+
 `*~~𐂯𝚙𝚎𝚋𝚋𝚕𝚎 𝚔𝚒𝚗 | 𝚊𝚜𝚔  𝚏𝚘𝚛 𝚛𝚎𝚊𝚕 𝚙𝚛𝚗𝚜 / 𝚊𝚗𝚢 𝚙𝚛𝚗𝚜𐂯~~*`
 *ello i'm dwagon and i main pebble mostly* 
 ⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝
@@ -16,6 +17,7 @@
 - i am cringe sometimes deal with it
 - frq/dms open !! don't spam me to much though..or send to much at once  if my status is do not disturb
 - my kins are sort of like personalitys!! i'm mostly pebble though!!
+<img width="435" height="371" alt="Screenshot 2026-12-01 at 12 17 19 AM" src="https://github.com/user-attachments/assets/9c815eee-e74c-46a6-98ed-f1e5cba345e7" />
 ⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝.⏝
 thats it ok? i'm to lazy to do the restahh 
 𐂯 -"arf arf!!!!"
